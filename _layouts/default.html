@@ -66,7 +66,7 @@
 
 <div id="pay">
   <div id="stripe">
-    for <input autocomplete="off" type="number" id="horizon" value="0" size="2" min="0" max="9" oninput="this.value=this.value.slice(0,1);"/> <label for="horizon">years</label> <small>(0 is sponsorship)</small><br/>
+    every <input autocomplete="off" type="number" id="interval" value="0" size="2" min="0" max="12" oninput="this.value=Math.min(this.value, 12);"/> <label for="interval">months</label> <small>(0 is one-time)</small><br/>
   <!--Create a button that your customers click to complete their purchase. Customize the styling to suit your branding.-->
     𝓔<input autocomplete="off" id="amount" size="2" type="text" value="10" onchange="document.getElementById('quantity').value=this.value;document.getElementById('fiatValue').value=this.value;"/>
     <button id="checkout-button" role="link">Pay by Stripe</button><br/>
@@ -157,7 +157,7 @@
 	    <button id="subscribe-button" type="submit"><i class="material-icons notranslate">mail_outline</i> Join</button>
 	  </form>
 	</div>
-	<button id="invest-button" onclick="javascript:showPay();"><i class="material-symbols-outlined notranslate">card_membership</i> Invest</button>
+	<button id="invest-button" onclick="javascript:showPay();"><i class="material-symbols-outlined notranslate">card_membership</i> Pay Now</button>
 	      
     </div><!-- end banner -->
     
